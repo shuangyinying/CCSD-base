@@ -1,0 +1,2 @@
+# CCSD-base
+git for CCSD/THC-CCSD/THC-sRI-CCSD

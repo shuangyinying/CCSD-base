@@ -130,8 +130,7 @@ def _show_ase_molecule(atoms):
     LegendGUI().run()
 
 
-def draw_molecule(atom, *, flag_plot_atom = True, flag_lookup_pubchem = False):
-    """Report a neutral geometry in Angstrom and optionally open an ASE window."""
+def _report_geometry(atom, flag_lookup_pubchem):
     rows = [line.split() for line in atom.splitlines() if line.strip()]
     numbers = [atomic_number(symbol) for symbol, _, _, _ in rows]
     positions = [[float(x), float(y), float(z)] for _, x, y, z in rows]
@@ -141,6 +140,12 @@ def draw_molecule(atom, *, flag_plot_atom = True, flag_lookup_pubchem = False):
     print(f" Molecular formula: {real_atoms.get_chemical_formula()}", flush = True)
     print(f" Total electrons: {int(real_atoms.numbers.sum())}\n", flush = True)
 
+    return atoms
+
+
+def draw_molecule(atom, *, flag_plot_atom = True, flag_lookup_pubchem = False):
+    """Report a neutral geometry in Angstrom and optionally open an ASE window."""
+    atoms = _report_geometry(atom, flag_lookup_pubchem)
     if not flag_plot_atom:
         return
 

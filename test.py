@@ -1,6 +1,7 @@
 import torch
-import geo, geo_h2o
-from draw import draw_molecule
+import geo, geo_h2o # geometry
+from draw_py3 import draw_molecule # molecule draw
+#from draw_ase import draw_molecule
 
 # ---- molecular geometry ----
 # input the geometry, here use water as example

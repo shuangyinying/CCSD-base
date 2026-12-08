@@ -1,6 +1,6 @@
-import sys
 import torch
-import geo_h2o
+import geo, geo_h2o
+from draw import draw_molecule
 
 # ---- molecular geometry ----
 # water as example
@@ -11,24 +11,13 @@ H    -0.623370    -0.719980    -0.273990
 H    -0.417950     0.335830     0.839320
 """
 # or use the geo_h2o module to generate water cluster geometry
-atom, _ = geo_h2o.geo_water(1) # input 'nwater'
+atom, _ = geo_h2o.geo_water(3) # input 'nwater'
+atom, molecular = geo.geo(105)
 
-# --- draw the molecule (optional) ---
+# --- molecular information and optional drawing ---
 flag_plot_atom = True
-if flag_plot_atom:
-    from ase import Atoms
-    from ase.visualize import view
-
-    rows = [line.split() for line in atom.splitlines() if line.strip()]
-    symbols = [symbol for symbol, _, _, _ in rows]
-    positions = [[float(x), float(y), float(z)] for _, x, y, z in rows]
-    atoms = Atoms(symbols, positions = positions)
-    view(atoms, viewer = "ase", block = False)
-
-    # from pathlib import Path
-    # from ase.io import write
-    # image_path = Path(__file__).with_name("atom.png")
-    # write(image_path, atoms, rotation = "25x, 20y, 0z")
+flag_lookup_pubchem = True # Look up unrecognized names online.
+draw_molecule(atom, flag_plot_atom = flag_plot_atom, flag_lookup_pubchem = flag_lookup_pubchem)
 
 # ---- which method to run ----
 sri = 0                    # default '2': 0 - CCSD, 1 - THC-CCSD, 2 - THC-sRI-CCSD

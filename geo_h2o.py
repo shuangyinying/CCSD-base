@@ -1,9 +1,4 @@
-# Water clusters from ByteQC cump2/test/mp2.py; coordinates in Angstrom.
-# MP2 benchmark sizes: 1, 2, 3, 4, 6, 8, 10, 12, 14, 16, 20, 24, 28, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144.
-
-
 def geo_water(nwater):
-    # Return (coordinates, "(H2O)nwater") for 1 <= nwater <= 144.
     if isinstance(nwater, bool) or not isinstance(nwater, int):
         raise TypeError("nwater must be an integer")
     if not 1 <= nwater <= 144:

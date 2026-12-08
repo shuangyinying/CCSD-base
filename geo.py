@@ -1,62 +1,3 @@
-### hydrogen dimer chains, self draw and not opt ###
-# 1-H2, 2-H4, 3-H10, 4-H20, 5-H30, 6-H50, 7-H80, 8-H100, 9-H200, 10-H300, 11-H400, 12-H500, 13-H800, 14-H1000, 15-H2000
-
-### small molecules, from DOI: 10.1021/acs.jctc.5b00453 ###
-# 19-H2O, 20-H2O_lcy, 21-He, 22-Be, 23-Ne, 24-LiH, 25-LiF, 26-HF
-
-### linear alkane ### self-draw and opt with CIS S1 ccpvdz
-# 31-CH4, 32-C2H6, 33-C3H8, 34-C4H10, 35-C5H12,
-# 36-C6H14, 37-C7H16, 38-C8H18, 39-C9H20, 40-C10H22,
-# 41-C15H32, 42-C20H42, 43-C30H62, 44-C40H82
-
-### (all-E) olefin chains, self draw and not opt, extended from ethene ###
-# 51-(all-E)-C2H4, 52-(all-E)-C4H6, 53-(all-E)-C6H8, 54-(all-E)-C8H10, 55-(all-E)-C10H12,
-# 56-(all-E)-C12H14, 57-(all-E)-C14H16, 58-(all-E)-C16H18, 59-(all-E)-C18H20, 60-(all-E)-C20H22,
-# 61-(all-E)-C22H24, 62-(all-E)-C24H26, 63-(all-E)-C26H28, 64-(all-E)-C28H30, 65-(all-E)-C30H32
-# 66-(all-E)-C40H42, 67-(all-E)-C60H62, 68-(all-E)-C80H82, 69-(all-E)-C120H122
-
-### double combined systems, from DOI: 10.1021/ct400057w ###
-# 81-H2O-NH3, 82-H2O-H2O, 83-HCN-HCN, 84-HF-HF, 85-NH3-NH3, 86-Ar-CH4, 87-Ar-C2H4, 88-C2H4-C2H2, 89-C2H4-C2H4, 90-C2H2-C2H2
-# 91-H2O, 92-NH3, 93-HCN, 94-HF, 95-Ar, 96-C2H4, 97-C2H2
-
-### Bn4&5, from Zhichang Liu Group ###
-# 101-m-cis-Bn4, 102-m-trans-Bn4, 103-m-cis-Bn5, 104-m-trans-Bn5
-
-### TADF molecule, from Qi Ou ###
-# 105-DABNA(C30H21N2B)
-
-### medium-sized organic systems, from Schreiber's test set DOI: 10.1063/1.2889385 ###
-# 110-Cyclopropene环丙烯, 111-Cyclopentadiene环戊二烯, 112-Norbornadiene降冰片二烯
-# 113-Benzene苯, 114-Naphthalene萘, 115-Furan呋喃, 116-Pyrrole吡咯, 117-Imidazole咪唑, 118-Pyridine吡啶
-# 119-Pyrazine吡嗪, 120-Pyrimidine嘧啶, 121-Pyridazine哒嗪, 122-s-Triazine均三嗪, 123-s-Tetrazine均四嗪
-# 124-Formaldehyde甲醛, 125-Acetone丙酮, 126-p-Benzoquinone对苯醌, 127-Formamide甲酰胺, 128-Acetamide乙酰胺, 129-Propanamide丙酰胺
-# 130-Cytosine胞嘧啶C, 131-Thymine胸腺嘧啶T, 132-Uracil尿嘧啶U, 133-Adenine腺嘌呤A
-
-### for geo opt ###
-# 141-BF, 142-CH2NH, 143-H2S, 144-N2H2, 145-FOH, 146-CO2, 147-CO, 148-N2, 149-F2
-
-### p-hydroxybenzoic acid oligomers, self draw ###
-# 151-(PHBA)1, 152-(PHBA)2, 153-(PHBA)3, 154-(PHBA)4, 155-(PHBA)5
-
-### water clusters, from Ergoscf: http://www.ergoscf.org/xyz/h2o.php ###
-# 161-(H2O)1, 162-(H2O)5, 163-(H2O)10, 164-(H2O)20, 165-(H2O)32, 166-(H2O)47, 167-(H2O)76, 168-(H2O)100
-
-# TADF: excited state geometries optimized with functional: B3LYP / basis: 6-31G(d)
-# 171-DABNA-1, 172-DABNA-2, 173-CzBN, 174-t-DABNA, 175-2F-BN, 176-3F-BN, 177-4F-BN,
-# 178-p-Cz-BNCz, 179-m-Cz-BNCz, 180-AZA-BN, 181-DtBuCzB, 182-DtBuPhCzB,
-# 183-ADBNA-Me-Mes, 184-ADBNA-Me-Mes-Tip, 185-ADBNA-Me-MesF, 186-ADBNA-Me-MesCz
-
-# TADF, S0 geometries optimized with r2SCAN-3c, from DOI: 10.1021/acs.jpclett.4c03192
-# 191-DOBNA, 192-DABNA-1, 193-DABNA-2, 194-t-DABNA, 195-BN-DMAC,
-# 196-TABNA, 197-B2, 198-v-DABNA, 199-α-3BNOH, 200-DtBuCzB,
-# 201-DtBuPhCzB, 202-2F-BN, 203-3F-BN, 204-4F-BN, 205-m-Cz-BNCz,
-# 206-AZA-BN, 207-BBCz-DB, 208-R-BN, 209-ADBNA-Me-Mes, 210-ADBNA-Me-Tip,
-# 211-ADBNA-Me-Mes,MesF, 212-ADBNA-Me-MesF, 213-ADBNA-Me-Mes,MesCz, 214-ADBNA-Me-MesCz, 215-OAB-ABP-1,
-# 216-DiKTa, 217-3-PhQAD, 218-7-PhQAD, 219-Mes3DiKTa, 220-DDiKTa,
-# 221-DQAO, 222-OQAO, 223-SQAO, 224-QA-1, 225-QA-2
-
-### extensions ###
-
 def geo(option):
     if option == 1:
         mol = geo_h2()
@@ -601,7 +542,6 @@ def geo(option):
     return mol, molecular
 
 
-# 1-H2
 def geo_h2():
     out = """
     H 0.0 0.0 0.0
@@ -609,7 +549,6 @@ def geo_h2():
     """
     return out
 
-# 2-H4
 def geo_h4():
     out = """
     H 0.0 0.0 0.0
@@ -619,7 +558,6 @@ def geo_h4():
     """
     return out
 
-# 3-H10
 def geo_h10():
     out = """
     H 0.0 0.0 0.0
@@ -635,7 +573,6 @@ def geo_h10():
     """
     return out
 
-# 4-H20
 def geo_h20():
     out = """
     H 0.0 0.0 0.0
@@ -661,7 +598,6 @@ def geo_h20():
     """
     return out
 
-# 5-H30
 def geo_h30():
     out = """
     H 0.0 0.0 0.0
@@ -697,7 +633,6 @@ def geo_h30():
     """
     return out
 
-# 6-H50
 def geo_h50():
     out = """
     H 0.0 0.0 0.0
@@ -753,7 +688,6 @@ def geo_h50():
     """
     return out
 
-# 7-H80
 def geo_h80():
     out = """
     H 0.0 0.0 0.0
@@ -839,7 +773,6 @@ def geo_h80():
     """
     return out
 
-# 8-H100
 def geo_h100():
     out = """
     H 0.0 0.0 0.0
@@ -945,7 +878,6 @@ def geo_h100():
     """
     return out
 
-# 9-H200
 def geo_h200():
     out = """
     H 0.0 0.0 0.0
@@ -1151,7 +1083,6 @@ def geo_h200():
     """
     return out
 
-# 10-H300
 def geo_h300():
     out = """
     H 0.0 0.0 0.0
@@ -1457,7 +1388,6 @@ def geo_h300():
     """
     return out
 
-# 11-H400
 def geo_h400():
     out = """
     H 0.0 0.0 0.0
@@ -1863,7 +1793,6 @@ def geo_h400():
     """
     return out
 
-# 12-H500
 def geo_h500():
     out = """
     H 0.0 0.0 0.0
@@ -2369,7 +2298,6 @@ def geo_h500():
     """
     return out
 
-# 13-H800
 def geo_h800():
     out = """
     H 0.0 0.0 0.0
@@ -3175,7 +3103,6 @@ def geo_h800():
     """
     return out
 
-# 14-H1000
 def geo_h1000():
     out = """
     H 0.0 0.0 0.0
@@ -4181,7 +4108,6 @@ def geo_h1000():
     """
     return out
 
-# 14-H2000
 def geo_h2000():
     out = """
     H 0.0 0.0 0.0
@@ -6187,7 +6113,6 @@ def geo_h2000():
     """
     return out
 
-# 19-H2O
 def geo_h2o():
     out = """
     O  0.0000 0.0000 0.0000
@@ -6196,7 +6121,6 @@ def geo_h2o():
     """
     return out
 
-# 20-H2O_lcy
 def geo_h2o_lcy():
     out = """
     O 0.0 0.0 0.0
@@ -6205,28 +6129,24 @@ def geo_h2o_lcy():
     """
     return out
 
-# 21-He
 def geo_he():
     out = """
     He  0.0000  0.0000  0.0000
     """
     return out
 
-# 22-Be
 def geo_be():
     out = """
     Be  0.0000  0.0000  0.0000
     """
     return out
 
-# 23-Ne
 def geo_ne():
     out = """
     Ne  0.0000  0.0000  0.0000
     """
     return out
 
-# 24-LiH
 def geo_lih():
     out = """
     Li 0.0000  0.0000  0.0000
@@ -6234,7 +6154,6 @@ def geo_lih():
     """
     return out
 
-# 25-LiF
 def geo_lif():
     out = """
     Li 0.0000  0.0000  0.0000
@@ -6242,7 +6161,6 @@ def geo_lif():
     """
     return out
 
-# 26-HF
 def geo_hf():
     out = """
     H  0.0000  0.0000  0.0000
@@ -6250,7 +6168,6 @@ def geo_hf():
     """
     return out
 
-# 31-CH4
 def geo_ch4():
     out = """
     C      -0.0000234017    -0.0000008692     0.0000000000
@@ -6261,7 +6178,6 @@ def geo_ch4():
     """
     return out
 
-# 32-C2H6
 def geo_c2h6():
     out = """
     C      -0.7625480424    -0.0000002704    -0.0000018616
@@ -6275,7 +6191,6 @@ def geo_c2h6():
     """
     return out
 
-# 33-C3H8
 def geo_c3h8():
     out = """
     C      -0.0000314003    -0.5838441250    -0.0000576013
@@ -6292,7 +6207,6 @@ def geo_c3h8():
     """
     return out
 
-# 34-C4H10
 def geo_c4h10():
     out = """
     C       0.5665123972    -0.5125573668    -0.0001429998
@@ -6312,7 +6226,6 @@ def geo_c4h10():
     """
     return out
 
-# 35-C5H12
 def geo_c5h12():
     out = """
     C      -0.0000000000     0.0000000000     0.3180889152
@@ -6335,7 +6248,6 @@ def geo_c5h12():
     """
     return out
 
-# 36-C6H14
 def geo_c6h14():
     out = """
     C       3.2115874374    -0.2121542140     0.0000996262
@@ -6361,7 +6273,6 @@ def geo_c6h14():
     """
     return out
 
-# 37-C7H16
 def geo_c7h16():
     out = """
     C       3.8298852591    -0.3499508235     0.0001638508
@@ -6390,7 +6301,6 @@ def geo_c7h16():
     """
     return out
 
-# 38-C8H18
 def geo_c8h18():
     out = """
     C       4.4813638638    -0.2589992019     0.0000853632
@@ -6422,7 +6332,6 @@ def geo_c8h18():
     """
     return out
 
-# 39-C9H20
 def geo_c9h20():
     out = """
     C       5.1081309536    -0.3658626973     0.0001839949
@@ -6457,7 +6366,6 @@ def geo_c9h20():
     """
     return out
 
-# 40-C10H22
 def geo_c10h22():
     out = """
     C       5.7553112977    -0.2882358697     0.0001101234
@@ -6495,7 +6403,6 @@ def geo_c10h22():
     """
     return out
 
-# 41-C15H32
 def geo_c15h32():
     out = """
     C       8.9422756787    -0.3882560899     0.0001533008
@@ -6548,7 +6455,6 @@ def geo_c15h32():
     """
     return out
 
-# 42-C20H42
 def geo_c20h42():
     out = """
     C      12.1398248644    -0.3508711517     0.0001623103
@@ -6616,7 +6522,6 @@ def geo_c20h42():
     """
     return out
 
-# 43-C30H62
 def geo_c30h62():
     out = """
     C      18.5290889255    -0.3736275532     0.0001290720
@@ -6713,7 +6618,6 @@ def geo_c30h62():
     """
     return out
 
-# 44-C40H82
 def geo_c40h82():
     out = """
     C      24.9191140855    -0.3853283659     0.0001243364
@@ -6841,7 +6745,6 @@ def geo_c40h82():
     """
     return out
 
-# 51-(all-E)-C2H4
 def geo_E_c2h4():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -6853,7 +6756,6 @@ def geo_E_c2h4():
     """
     return out
 
-# 52-(all-E)-C4H6
 def geo_E_c4h6():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -6869,7 +6771,6 @@ def geo_E_c4h6():
     """
     return out
 
-# 53-(all-E)-C6H8
 def geo_E_c6h8():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -6889,7 +6790,6 @@ def geo_E_c6h8():
     """
     return out
 
-# 54-(all-E)-C8H10
 def geo_E_c8h10():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -6913,7 +6813,6 @@ def geo_E_c8h10():
     """
     return out
 
-# 55-(all-E)-C10H12
 def geo_E_c10h12():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -6941,7 +6840,6 @@ def geo_E_c10h12():
     """
     return out
 
-# 56-(all-E)-C12H14
 def geo_E_c12h14():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -6973,7 +6871,6 @@ def geo_E_c12h14():
     """
     return out
 
-# 57-(all-E)-C14H16
 def geo_E_c14h16():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7009,7 +6906,6 @@ def geo_E_c14h16():
     """
     return out
 
-# 58-(all-E)-C16H18
 def geo_E_c16h18():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7049,7 +6945,6 @@ def geo_E_c16h18():
     """
     return out
 
-# 59-(all-E)-C18H20
 def geo_E_c18h20():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7093,7 +6988,6 @@ def geo_E_c18h20():
     """
     return out
 
-# 60-(all-E)-C20H22
 def geo_E_c20h22():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7141,7 +7035,6 @@ def geo_E_c20h22():
     """
     return out
 
-# 61-(all-E)-C22H24
 def geo_E_c22h24():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7193,7 +7086,6 @@ def geo_E_c22h24():
     """
     return out
 
-# 62-(all-E)-C24H26
 def geo_E_c24h26():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7249,7 +7141,6 @@ def geo_E_c24h26():
     """
     return out
 
-# 63-(all-E)-C26H28
 def geo_E_c26h28():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7309,7 +7200,6 @@ def geo_E_c26h28():
     """
     return out
 
-# 64-(all-E)-C28H30
 def geo_E_c28h30():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7373,7 +7263,6 @@ def geo_E_c28h30():
     """
     return out
 
-# 65-(all-E)-C30H32
 def geo_E_c30h32():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7441,7 +7330,6 @@ def geo_E_c30h32():
     """
     return out
 
-# 66-(all-E)-C40H42
 def geo_E_c40h42():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7529,7 +7417,6 @@ def geo_E_c40h42():
     """
     return out
 
-# 67-(all-E)-C60H62
 def geo_E_c60h62():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7657,7 +7544,6 @@ def geo_E_c60h62():
     """
     return out
 
-# 68-(all-E)-C80H82
 def geo_E_c80h82():
     out = """
     H -0.923274 -1.238289  0.000000
@@ -7825,7 +7711,6 @@ def geo_E_c80h82():
     """
     return out
 
-# 69-(all-E)-C120H122
 def geo_E_c120h122():
     out = """
     H  74.324744   0.257675   0.000000
@@ -8074,7 +7959,6 @@ def geo_E_c120h122():
     return out
 
 
-# 81-H2O-NH3
 def geo_h2o_nh3():
     out = """
     O  0.000000000 -0.057865710 -1.479793030
@@ -8087,7 +7971,6 @@ def geo_h2o_nh3():
     """
     return out
 
-# 82-H2O-H2O
 def geo_h2o_h2o():
     out = """
     O -0.066999140  0.000000000  1.494354740
@@ -8099,7 +7982,6 @@ def geo_h2o_h2o():
     """
     return out
 
-# 83-HCN-HCN
 def geo_hcn_hcn():
     out = """
     H  0.000000000  0.000000000  3.855213060
@@ -8111,7 +7993,6 @@ def geo_hcn_hcn():
     """
     return out
 
-# 84-HF-HF
 def geo_hf_hf():
     out = """
     H  0.000000000  0.802679820  1.695293290
@@ -8121,7 +8002,6 @@ def geo_hf_hf():
     """
     return out
 
-# 85-NH3-NH3
 def geo_nh3_nh3():
     out = """
     N -0.049981290 -1.587093230  0.000000000
@@ -8135,7 +8015,6 @@ def geo_nh3_nh3():
     """
     return out
 
-# 86-Ar-CH4
 def geo_ar_ch4():
     out = """
     C  -0.000000000  0.000000000 -2.624584280
@@ -8147,7 +8026,6 @@ def geo_ar_ch4():
     """
     return out
 
-# 87-Ar-C2H4
 def geo_ar_c2h4():
     out = """
     C   0.000000000  0.667180730 -2.290248250
@@ -8160,7 +8038,6 @@ def geo_ar_c2h4():
     """
     return out
 
-# 88-C2H4-C2H2
 def geo_c2h4_c2h2():
     out = """
     H -0.923961000  1.231956000 -1.684781230
@@ -8176,7 +8053,6 @@ def geo_c2h4_c2h2():
     """
     return out
 
-# 89-C2H4-C2H4
 def geo_c2h4_c2h4():
     out = """
     H -0.923961000  1.231956000 -1.750000000
@@ -8194,7 +8070,6 @@ def geo_c2h4_c2h4():
     """
     return out
 
-# 90-C2H2-C2H2
 def geo_c2h2_c2h2():
     out = """
     H -0.000000000 -1.667865000 -1.750000000
@@ -8208,9 +8083,7 @@ def geo_c2h2_c2h2():
     """
     return out
 
-# 91-H2O
 
-# 92-NH3
 def geo_nh3():
     out = """
     N  0.0000  0.0000  0.0000
@@ -8220,7 +8093,6 @@ def geo_nh3():
     """
     return out
 
-# 93-HCN
 def geo_hcn():
     out = """
     C  0.0000  0.0000  0.0000
@@ -8229,16 +8101,13 @@ def geo_hcn():
     """
     return out
 
-# 94-HF
 
-# 95-Ar
 def geo_ar():
     out = """
     Ar  0.0000  0.0000  0.0000
     """
     return out
 
-# 96-C2H4
 def geo_c2h4():
     out = """
     C  0.0000  0.0000  0.0000
@@ -8250,7 +8119,6 @@ def geo_c2h4():
     """
     return out
 
-# 97-C2H2
 def geo_c2h2():
     out = """
     C  0.0000 0.0000  0.6015
@@ -8260,7 +8128,6 @@ def geo_c2h2():
     """
     return out
 
-# 101-m-cis-Bn4
 def geo_cis_bn4():
     out = """
     C  4.127403 -0.403362 -1.367914
@@ -8356,7 +8223,6 @@ def geo_cis_bn4():
     """
     return out
 
-# 102-m-trans-Bn4
 def geo_trans_bn4():
     out = """
     C -4.386817 -0.631444  1.308601
@@ -8452,7 +8318,6 @@ def geo_trans_bn4():
     """
     return out
 
-# 103-m-cis-Bn5
 def geo_cis_bn5():
     out = """
     C -0.557827  3.053342  0.693966
@@ -8538,7 +8403,6 @@ def geo_cis_bn5():
     """
     return out
 
-# 104-m-trans-Bn5
 def geo_trans_bn5():
     out = """
     C -0.867118 -2.738198 -1.098313
@@ -8624,7 +8488,6 @@ def geo_trans_bn5():
     """
     return out
 
-# 105-DABNA
 def geo_dabna():
     out = """
     N  0.00000000  0.00000000  0.00000000
@@ -8684,7 +8547,6 @@ def geo_dabna():
     """
     return out
 
-# 110-Cyclopropene环丙烯
 def geo_cyclopropene():
     out = """
     H  0.912650  0.000000  1.457504
@@ -8697,7 +8559,6 @@ def geo_cyclopropene():
     """
     return out
 
-# 111-Cyclopentadiene环戊二烯
 def geo_cyclopentadiene():
     out = """
     H -0.879859  0.000000  1.874608
@@ -8714,7 +8575,6 @@ def geo_cyclopentadiene():
     """
     return out
 
-# 112-Norbornadiene降冰片二烯
 def geo_norbornadiene():
     out = """
     H  0.901419  0.000000  1.967823
@@ -8735,7 +8595,6 @@ def geo_norbornadiene():
     """
     return out
 
-# 113-Benzene苯
 def geo_benzene():
     out = """
     H  0.000000  2.484212  0.000000
@@ -8753,7 +8612,6 @@ def geo_benzene():
     """
     return out
 
-# 114-Naphthalene萘
 def geo_naphthalene():
     out = """
     H  1.240557  2.492735  0.000000
@@ -8777,7 +8635,6 @@ def geo_naphthalene():
     """
     return out
 
-# 115-Furan呋喃
 def geo_furan():
     out = """
     H  0.000000  2.051058  0.851533
@@ -8792,7 +8649,6 @@ def geo_furan():
     """
     return out
 
-# 116-Pyrrole吡咯
 def geo_pyrrole():
     out = """
     H  0.000000  2.114611  0.770889
@@ -8808,7 +8664,6 @@ def geo_pyrrole():
     """
     return out
 
-# 117-Imidazole咪唑
 def geo_imidazole():
     out = """
     H  0.000000  2.119822  0.714354
@@ -8823,7 +8678,6 @@ def geo_imidazole():
     """
     return out
 
-# 118-Pyridine吡啶
 def geo_pyridine():
     out = """
     H  0.000000  2.061947  1.308539
@@ -8840,7 +8694,6 @@ def geo_pyridine():
     """
     return out
 
-# 119-Pyrazine吡嗪
 def geo_pyrazine():
     out = """
     H  0.000000  2.068464  1.258236
@@ -8856,7 +8709,6 @@ def geo_pyrazine():
     """
     return out
 
-# 120-Pyrimidine嘧啶
 def geo_pyrimidine():
     out = """
     H  0.000000  2.156588  1.120200
@@ -8872,7 +8724,6 @@ def geo_pyrimidine():
     """
     return out
 
-# 121-Pyridazine哒嗪
 def geo_pyridazine():
     out = """
     H  0.000000  2.409486 -0.149325
@@ -8888,7 +8739,6 @@ def geo_pyridazine():
     """
     return out
 
-# 122-s-Triazine均三嗪
 def geo_s_triazine():
     out = """
     H  0.000000  0.000000  2.386083
@@ -8903,7 +8753,6 @@ def geo_s_triazine():
     """
     return out
 
-# 123-s-Tetrazine均四嗪
 def geo_s_tetrazine():
     out = """
     H  0.000000  0.000000 -2.354794
@@ -8917,7 +8766,6 @@ def geo_s_tetrazine():
     """
     return out
 
-# 124-Formaldehyde甲醛
 def geo_hcho():
     out = """
     H  0.000000  0.934473 -0.588078
@@ -8927,7 +8775,6 @@ def geo_hcho():
     """
     return out
 
-# 125-Acetone丙酮
 def geo_acetone():
     out = """
     H  0.000000  2.136732 -0.112445
@@ -8943,7 +8790,6 @@ def geo_acetone():
     """
     return out
 
-# 126-p-Benzoquinone对苯醌
 def geo_p_benzoquinone():
     out = """
     H  0.000000  2.182973  1.259286
@@ -8961,7 +8807,6 @@ def geo_p_benzoquinone():
     """
     return out
 
-# 127-Formamide甲酰胺
 def geo_hconh2():
     out = """
     H -0.927427 -0.600301  0.000000
@@ -8973,7 +8818,6 @@ def geo_hconh2():
     """
     return out
 
-# 128-Acetamide乙酰胺
 def geo_meconh2():
     out = """
     H  1.173209 -1.735763  0.000000
@@ -8988,7 +8832,6 @@ def geo_meconh2():
     """
     return out
 
-# 129-Propanamide丙酰胺
 def geo_etconh2():
     out = """
     H  1.171887 -1.734653  0.000000
@@ -9006,7 +8849,6 @@ def geo_etconh2():
     """
     return out
 
-# 130-Cytosine胞嘧啶C
 def geo_cytosine():
     out = """
     H -2.114860 -1.429678  0.000000
@@ -9025,7 +8867,6 @@ def geo_cytosine():
     """
     return out
 
-# 131-Thymine胸腺嘧啶T
 def geo_thymine():
     out = """
     H  0.217481 -2.676720  0.000000
@@ -9046,7 +8887,6 @@ def geo_thymine():
     """
     return out
 
-# 132-Uracil尿嘧啶U
 def geo_uracil():
     out = """
     H -2.025413 -1.517742  0.000000
@@ -9064,7 +8904,6 @@ def geo_uracil():
     """
     return out
 
-# 133-Adenine腺嘌呤A
 def geo_adenine():
     out = """
     H  0.974930 -3.075149  0.000000
@@ -9085,7 +8924,6 @@ def geo_adenine():
     """
     return out
 
-# 141-BF
 def geo_bf():
     out = """
     B  -0.667   0.385   0.000
@@ -9093,7 +8931,6 @@ def geo_bf():
     """
     return out
 
-# 142-CH2NH
 def geo_ch2nh():
     out = """
     C  -0.392  -0.094   0.000
@@ -9104,7 +8941,6 @@ def geo_ch2nh():
     """
     return out
 
-# 143-H2S
 def geo_h2s():
     out = """
     H  -0.777   0.897   0.000
@@ -9113,7 +8949,6 @@ def geo_h2s():
     """
     return out
 
-# 144-N2H2
 def geo_n2h2():
     out = """
     H  -1.168   0.607   0.000
@@ -9123,7 +8958,6 @@ def geo_n2h2():
     """
     return out
 
-# 145-FOH
 def geo_foh():
     out = """
     F  -1.064   0.272   0.000
@@ -9132,7 +8966,6 @@ def geo_foh():
     """
     return out
 
-# 146-CO2
 def geo_co2():
     out = """
     O  -1.198   0.000   0.000
@@ -9141,7 +8974,6 @@ def geo_co2():
     """
     return out
 
-# 147-CO
 def geo_co():
     out = """
     O  -0.550   0.000   0.000
@@ -9149,7 +8981,6 @@ def geo_co():
     """
     return out
 
-# 148-N2
 def geo_n2():
     out = """
     N  -0.527   0.000   0.000
@@ -9157,7 +8988,6 @@ def geo_n2():
     """
     return out
 
-# 149-F2
 def geo_f2():
     out = """
     F  -0.720   0.000   0.000
@@ -9166,7 +8996,6 @@ def geo_f2():
     return out
 
 
-# 151-(PHBA)1
 def geo_phba1():
     out = """
     C   1.272   1.193  -0.316
@@ -9188,7 +9017,6 @@ def geo_phba1():
     """
     return out
 
-# 152-(PHBA)2
 def geo_phba2():
     out = """
     C  -0.411   1.034  -0.236
@@ -9223,7 +9051,6 @@ def geo_phba2():
     """
     return out
 
-# 153-(PHBA)3
 def geo_phba3():
     out = """
     C   5.313   0.495   1.027
@@ -9271,7 +9098,6 @@ def geo_phba3():
     """
     return out
 
-# 154-(PHBA)4
 def geo_phba4():
     out = """
     C   6.044   1.106   2.037
@@ -9332,7 +9158,6 @@ def geo_phba4():
     """
     return out
 
-# 155-(PHBA)5
 def geo_phba5():
     out = """
     C   2.060   3.720   1.859
@@ -9406,7 +9231,6 @@ def geo_phba5():
     """
     return out
 
-# 161-(H2O)1
 def geo_h2o_1():
     out = """
     O       99.814000000   100.835000000   101.232000000
@@ -9415,7 +9239,6 @@ def geo_h2o_1():
     """
     return out
 
-# 162-(H2O)5
 def geo_h2o_5():
     out = """
     O       99.814000000   100.835000000   101.232000000
@@ -9436,7 +9259,6 @@ def geo_h2o_5():
     """
     return out
 
-# 163-(H2O)10
 def geo_h2o_10():
     out = """
     O       97.873900000   103.017000000   100.816000000
@@ -9472,7 +9294,6 @@ def geo_h2o_10():
     """
     return out
 
-# 164-(H2O)20
 def geo_h2o_20():
     out = """
     O       97.873900000   103.017000000   100.816000000
@@ -9538,7 +9359,6 @@ def geo_h2o_20():
     """
     return out
 
-# 165-(H2O)32
 def geo_h2o_32():
     out = """
     O       97.873900000   103.017000000   100.816000000
@@ -9640,7 +9460,6 @@ def geo_h2o_32():
     """
     return out
 
-# 166-(H2O)47
 def geo_h2o_47():
     out = """
     O      101.140000000   103.233000000   105.698000000
@@ -9787,7 +9606,6 @@ def geo_h2o_47():
     """
     return out
 
-# 167-(H2O)76
 def geo_h2o_76():
     out = """
     O       96.287700000   105.219000000   103.893000000
@@ -10021,7 +9839,6 @@ def geo_h2o_76():
     """
     return out
 
-# 168-(H2O)100
 def geo_h2o_100():
     out = """
     O      104.008000000   103.223000000   106.729000000
@@ -10327,7 +10144,6 @@ def geo_h2o_100():
     """
     return out
 
-# 171-DABNA-1
 def geo_dabna_1():
     out = """
     C    0.729    2.905   -0.082
@@ -10387,7 +10203,6 @@ def geo_dabna_1():
     """
     return out
 
-# 172-DABNA-2
 def geo_dabna_2():
     out = """
     C   -0.616    4.095    0.440
@@ -10489,7 +10304,6 @@ def geo_dabna_2():
     """
     return out
 
-# 173-CzBN
 def geo_czbn():
     out = """
     C   -2.376    0.763    0.399
@@ -10545,7 +10359,6 @@ def geo_czbn():
     """
     return out
 
-# 174-t-DABNA
 def geo_t_dabna():
     out = """
     C   -0.053    3.296   -0.442
@@ -10653,7 +10466,6 @@ def geo_t_dabna():
     """
     return out
 
-# 175-2F-BN
 def geo_2f_bn():
     out = """
     C   -2.499    0.462    0.006
@@ -10767,7 +10579,6 @@ def geo_2f_bn():
     """
     return out
 
-# 176-3F-BN
 def geo_3f_bn():
     out = """
     C   -2.498    0.464    0.006
@@ -10881,7 +10692,6 @@ def geo_3f_bn():
     """
     return out
 
-# 177-4F-BN
 def geo_4f_bn():
     out = """
     C   -2.500    0.465    0.006
@@ -10995,7 +10805,6 @@ def geo_4f_bn():
     """
     return out
 
-# 178-p-Cz-BNCz
 def geo_p_cz_bncz():
     out = """
     C   -2.145    2.461    0.286
@@ -11143,7 +10952,6 @@ def geo_p_cz_bncz():
     """
     return out
 
-# 179-m-Cz-BNCz
 def geo_m_cz_bncz():
     out = """
     C   -3.673    1.636    1.116
@@ -11291,7 +11099,6 @@ def geo_m_cz_bncz():
     """
     return out
 
-# 180-AZA-BN
 def geo_aza_bn():
     out = """
     C   -2.622   -0.216   -0.113
@@ -11395,7 +11202,6 @@ def geo_aza_bn():
     """
     return out
 
-# 181-DtBuCzB
 def geo_dtbuczb():
     out = """
     C   -2.795    2.259    0.303
@@ -11532,7 +11338,6 @@ def geo_dtbuczb():
     """
     return out
 
-# 182-DtBuPhCzB
 def geo_dtbuphczb():
     out = """
     C   -2.797    0.344   -0.372
@@ -11656,7 +11461,6 @@ def geo_dtbuphczb():
     """
     return out
 
-# 183-ADBNA-Me-Mes
 def geo_adbna_me_mes():
     out = """
     C    1.173    2.524    0.405
@@ -11743,7 +11547,6 @@ def geo_adbna_me_mes():
     """
     return out
 
-# 184-ADBNA-Me-Mes-Tip
 def geo_adbna_me_mes_tip():
     out = """
     C    1.589    2.708    0.134
@@ -11866,7 +11669,6 @@ def geo_adbna_me_mes_tip():
     """
     return out
 
-# 185-ADBNA-Me-MesF
 def geo_adbna_me_mesf():
     out = """
     C    1.173    2.524    0.405
@@ -11953,7 +11755,6 @@ def geo_adbna_me_mesf():
     """
     return out
 
-# 186-ADBNA-Me-MesCz
 def geo_adbna_me_mescz():
     out = """
     C    2.045    2.713    0.061
@@ -12074,7 +11875,6 @@ def geo_adbna_me_mescz():
     """
     return out
 
-# 191-DOBNA
 def geo_kunze_dobna():
     out = """
     B   -0.0710665   1.7160187  -0.1759734
@@ -12112,7 +11912,6 @@ def geo_kunze_dobna():
     """
     return out
 
-# 192-DABNA-1
 def geo_kunze_dabna_1():
     out = """
     B   -0.0724650   1.5679630  -0.2495003
@@ -12172,7 +11971,6 @@ def geo_kunze_dabna_1():
     """
     return out
 
-# 193-DABNA-2
 def geo_kunze_dabna_2():
     out = """
     B   -0.0536473   1.8909045  -0.4000620
@@ -12274,7 +12072,6 @@ def geo_kunze_dabna_2():
     """
     return out
 
-# 194-t-DABNA
 def geo_kunze_t_dabna():
     out = """
     B    0.0122507   1.7527646  -0.0698370
@@ -12382,7 +12179,6 @@ def geo_kunze_t_dabna():
     """
     return out
 
-# 195-BN-DMAC
 def geo_kunze_bn_dmac():
     out = """
     B   -0.0002115   1.0553542  -0.0003798
@@ -12456,7 +12252,6 @@ def geo_kunze_bn_dmac():
     """
     return out
 
-# 196-TABNA
 def geo_kunze_tabna():
     out = """
     B   -0.0009776   1.6312859  -0.0150742
@@ -12526,7 +12321,6 @@ def geo_kunze_tabna():
     """
     return out
 
-# 197-B2
 def geo_kunze_b2():
     out = """
     B    0.1069155   1.5185883  -0.1232511
@@ -12624,7 +12418,6 @@ def geo_kunze_b2():
     """
     return out
 
-# 198-v-DABNA
 def geo_kunze_v_dabna():
     out = """
     B    2.5851873   1.7050368   0.6146547
@@ -12770,7 +12563,6 @@ def geo_kunze_v_dabna():
     """
     return out
 
-# 199-α-3BNOH
 def geo_kunze_alpha_3bnoh():
     out = """
     B   -2.4182979   0.9063428   0.9151837
@@ -12872,7 +12664,6 @@ def geo_kunze_alpha_3bnoh():
     """
     return out
 
-# 200-DtBuCzB
 def geo_kunze_dtbuczb():
     out = """
     B    0.0212949   1.0101873  -0.0492559
@@ -12976,7 +12767,6 @@ def geo_kunze_dtbuczb():
     """
     return out
 
-# 201-DtBuPhCzB
 def geo_kunze_dtbuphczb():
     out = """
     B    0.2044445   1.0559866   0.4460370
@@ -13120,7 +12910,6 @@ def geo_kunze_dtbuphczb():
     """
     return out
 
-# 202-2F-BN
 def geo_kunze_2f_bn():
     out = """
     B   -0.2727492   0.5735600   0.0419885
@@ -13234,7 +13023,6 @@ def geo_kunze_2f_bn():
     """
     return out
 
-# 203-3F-BN
 def geo_kunze_3f_bn():
     out = """
     B   -0.2792976   0.5671620   0.0323643
@@ -13348,7 +13136,6 @@ def geo_kunze_3f_bn():
     """
     return out
 
-# 204-4F-BN
 def geo_kunze_4f_bn():
     out = """
     B   -0.2789748   0.5698005   0.0302603
@@ -13462,7 +13249,6 @@ def geo_kunze_4f_bn():
     """
     return out
 
-# 205-m-Cz-BNCz
 def geo_kunze_m_cz_bncz():
     out = """
     B   -0.2962752   0.3416609   0.1872707
@@ -13610,7 +13396,6 @@ def geo_kunze_m_cz_bncz():
     """
     return out
 
-# 206-AZA-BN
 def geo_kunze_aza_bn():
     out = """
     B    0.5872535   1.3596796  -0.1148133
@@ -13737,7 +13522,6 @@ def geo_kunze_aza_bn():
     """
     return out
 
-# 207-BBCz-DB
 def geo_kunze_bbcz_db():
     out = """
     N   -0.5774803  -1.0488264   0.8170247
@@ -13883,7 +13667,6 @@ def geo_kunze_bbcz_db():
     """
     return out
 
-# 208-R-BN
 def geo_kunze_r_bn():
     out = """
     B   -0.0006641   2.9605844  -0.0002524
@@ -13977,7 +13760,6 @@ def geo_kunze_r_bn():
     """
     return out
 
-# 209-ADBNA-Me-Mes
 def geo_kunze_adbna_me_mes():
     out = """
     N   -0.3737293   1.2582583   0.1970023
@@ -14064,7 +13846,6 @@ def geo_kunze_adbna_me_mes():
     """
     return out
 
-# 210-ADBNA-Me-Tip
 def geo_kunze_adbna_me_tip():
     out = """
     N   -0.2087018   1.1240170   0.2731189
@@ -14187,7 +13968,6 @@ def geo_kunze_adbna_me_tip():
     """
     return out
 
-# 211-ADBNA-Me-Mes,MesF
 def geo_kunze_adbna_me_mes_mesf():
     out = """
     N   -0.4448957   1.0065698   0.3037063
@@ -14274,7 +14054,6 @@ def geo_kunze_adbna_me_mes_mesf():
     """
     return out
 
-# 212-ADBNA-Me-MesF
 def geo_kunze_adbna_me_mesf():
     out = """
     N   -0.4514988   0.9847904   0.2945774
@@ -14361,7 +14140,6 @@ def geo_kunze_adbna_me_mesf():
     """
     return out
 
-# 213-ADBNA-Me-Mes,MesCz
 def geo_kunze_adbna_me_mes_mescz():
     out = """
     N   -0.4020949   1.0761884   0.1811008
@@ -14465,7 +14243,6 @@ def geo_kunze_adbna_me_mes_mescz():
     """
     return out
 
-# 214-ADBNA-Me-MesCz
 def geo_kunze_adbna_me_mescz():
     out = """
     N   -0.3588962   1.0661267   0.3483812
@@ -14586,7 +14363,6 @@ def geo_kunze_adbna_me_mescz():
     """
     return out
 
-# 215-OAB-ABP-1
 def geo_kunze_oab_abp_1():
     out = """
     B   -2.3404001  -2.5470144  -0.2576646
@@ -14691,7 +14467,6 @@ def geo_kunze_oab_abp_1():
     """
     return out
 
-# 216-DiKTa
 def geo_kunze_dikta():
     out = """
     N   -0.4903714   0.1390027  -0.0670550
@@ -14731,7 +14506,6 @@ def geo_kunze_dikta():
     """
     return out
 
-# 217-3-PhQAD
 def geo_kunze_3_phqad():
     out = """
     N   -0.5566231   0.1904993  -0.0222347
@@ -14781,7 +14555,6 @@ def geo_kunze_3_phqad():
     """
     return out
 
-# 218-7-PhQAD
 def geo_kunze_7_phqad():
     out = """
     N   -0.5055549  -0.0122535  -0.0842665
@@ -14831,7 +14604,6 @@ def geo_kunze_7_phqad():
     """
     return out
 
-# 219-Mes3DiKTa
 def geo_kunze_mes3dikta():
     out = """
     N   -0.4927163   0.1925850  -0.0413544
@@ -14928,7 +14700,6 @@ def geo_kunze_mes3dikta():
     """
     return out
 
-# 220-DDiKTa
 def geo_kunze_ddikta():
     out = """
     N   -0.8982730  -0.2240809  -0.0058773
@@ -15000,7 +14771,6 @@ def geo_kunze_ddikta():
     """
     return out
 
-# 221-DQAO
 def geo_kunze_dqao():
     out = """
     N   -0.5403526  -0.0811005  -0.1459772
@@ -15047,7 +14817,6 @@ def geo_kunze_dqao():
     """
     return out
 
-# 222-OQAO
 def geo_kunze_oqao():
     out = """
     N   -0.5419895  -0.0142414  -0.1297592
@@ -15086,7 +14855,6 @@ def geo_kunze_oqao():
     """
     return out
 
-# 223-SQAO
 def geo_kunze_sqao():
     out = """
     N   -0.5506944  -0.0510298  -0.3220694
@@ -15125,7 +14893,6 @@ def geo_kunze_sqao():
     """
     return out
 
-# 224-QA-1
 def geo_kunze_qa_1():
     out = """
     N   -2.4250184  -2.8939603  -0.0025092
@@ -15235,7 +15002,6 @@ def geo_kunze_qa_1():
     """
     return out
 
-# 225-QA-2
 def geo_kunze_qa_2():
     out = """
     N   -2.2507368  -2.8661706   0.5475844
@@ -15296,6 +15062,3 @@ def geo_kunze_qa_2():
     H   -3.9964568  -5.6694170  -1.9407995
     """
     return out
-
-
-### extensions ###

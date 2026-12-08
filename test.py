@@ -3,16 +3,16 @@ import geo, geo_h2o
 from draw import draw_molecule
 
 # ---- molecular geometry ----
-# water as example
+# input the geometry, here use water as example
 atom = \
 """
 O     0.000000     0.000000     0.000000
 H    -0.623370    -0.719980    -0.273990
 H    -0.417950     0.335830     0.839320
 """
-# or use the geo_h2o module to generate water cluster geometry
-atom, _ = geo_h2o.geo_water(3) # input 'nwater'
-atom, molecular = geo.geo(105)
+# or use the geo/geo_h2o module to generate some examples
+#atom, _ = geo_h2o.geo_water(3) # input 'nwater'
+#atom, molecular = geo.geo(105)
 
 # --- molecular information and optional drawing ---
 flag_plot_atom = True

@@ -9,17 +9,19 @@ parser = ArgumentParser()
 parser.add_argument("xyz", type = Path, help = "XYZ file containing one geometry in angstrom")
 xyz_path = parser.parse_args().xyz
 try:
-    xyz_lines = xyz_path.read_text(encoding = "utf-8").rstrip().splitlines()
+    xyz_lines = xyz_path.read_text(encoding = "utf-8").strip().splitlines()
     if not xyz_lines:
-        raise ValueError("expected an atom count on the first line")
-    atom_count = int(xyz_lines[0])
-    if atom_count < 1:
-        raise ValueError("atom count must be positive")
-    atom_lines = xyz_lines[1:]
-    if len(atom_lines) == atom_count + 1:
-        atom_lines = atom_lines[1:]
-    if len(atom_lines) != atom_count:
-        raise ValueError(f"expected {atom_count} atom rows with an optional comment line")
+        raise ValueError("expected atom rows")
+    atom_lines = xyz_lines
+    if len(xyz_lines[0].split()) == 1:
+        atom_count = int(xyz_lines[0])
+        if atom_count < 1:
+            raise ValueError("atom count must be positive")
+        atom_lines = xyz_lines[1:]
+        if len(atom_lines) == atom_count + 1:
+            atom_lines = atom_lines[1:]
+        if len(atom_lines) != atom_count:
+            raise ValueError(f"expected {atom_count} atom rows with an optional comment line")
     if any(len(line.split()) != 4 for line in atom_lines):
         raise ValueError("expected atom rows in 'element x y z' format")
     atom = "\n".join(atom_lines)

@@ -26,7 +26,7 @@ python test.py water.xyz > outputfile.out
 
 The shell creates `outputfile.out` if needed and overwrites it if it already exists.
 
-Replace [`water.xyz`](water.xyz) with your molecule's XYZ file. The file must contain one geometry in angstroms, with the atom count first, an optional comment line, and one `element x y z` row per atom. The comment line can be left blank or omitted entirely.
+Replace [`water.xyz`](water.xyz) with your molecule's XYZ file. Use one `element x y z` row per atom, with coordinates in angstroms. You can start with the coordinate rows directly or put the atom count first, followed by an optional comment line. If supplied, the atom count must match the number of coordinate rows.
 
 ## Calculation settings
 

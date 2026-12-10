@@ -1,30 +1,36 @@
+from argparse import ArgumentParser
+from pathlib import Path
+
 import torch
-import geo, geo_h2o # geometry
-from draw_py3 import draw_molecule # molecule draw
-#from draw_ase import draw_molecule
+from pyscf import gto
 
 # ---- molecular geometry ----
-# input the geometry, here use water as example
-atom = \
-"""
-O     0.000000     0.000000     0.000000
-H    -0.623370    -0.719980    -0.273990
-H    -0.417950     0.335830     0.839320
-"""
-# or use the geo/geo_h2o module to generate some examples
-#atom, _ = geo_h2o.geo_water(3) # input 'nwater'
-#atom, molecular = geo.geo(105)
-
-# --- molecular information and optional drawing ---
-flag_plot_atom = True
-flag_lookup_pubchem = True # Look up unrecognized names online.
-draw_molecule(atom, flag_plot_atom = flag_plot_atom, flag_lookup_pubchem = flag_lookup_pubchem)
+parser = ArgumentParser()
+parser.add_argument("xyz", type = Path, help = "XYZ file containing one geometry in angstrom")
+xyz_path = parser.parse_args().xyz
+try:
+    xyz_lines = xyz_path.read_text(encoding = "utf-8").rstrip().splitlines()
+    if not xyz_lines:
+        raise ValueError("expected an atom count on the first line")
+    atom_count = int(xyz_lines[0])
+    if atom_count < 1:
+        raise ValueError("atom count must be positive")
+    atom_lines = xyz_lines[1:]
+    if len(atom_lines) == atom_count + 1:
+        atom_lines = atom_lines[1:]
+    if len(atom_lines) != atom_count:
+        raise ValueError(f"expected {atom_count} atom rows with an optional comment line")
+    if any(len(line.split()) != 4 for line in atom_lines):
+        raise ValueError("expected atom rows in 'element x y z' format")
+    atom = "\n".join(atom_lines)
+except (OSError, ValueError) as error:
+    parser.error(f"{xyz_path}: {error}")
 
 # ---- which method to run ----
-sri = 0                    # default '2': 0 - CCSD, 1 - THC-CCSD, 2 - THC-sRI-CCSD
+sri = 0                    # default '2': 0 - CCSD, 2 - THC-sRI-CCSD
 
 # ---- energy or gradient to calculate ----
-flag_gradient = False      # calculate energy or gradient, default 'false' to calculate energy only
+flag_gradient = True       # calculate energy or gradient, default 'false' to calculate energy only
 
 # ---- test-system parameters (modify these for different systems) ----
 basis = 'cc-pvdz'          # basis, default 'cc-pvdz'
@@ -33,8 +39,15 @@ maxiter = 50               # maximum number of iterations, default '50'
 e_convergence = 1.0e-5     # energy convergence threshold, default '1.0e-5'
 r_convergence = 1.0e-5     # residual convergence threshold, default '1.0e-5'
 dtype2 = torch.float32     # data type, default 'torch.float32'
+
+# for THC-sRI-CCSD only
 ntheta = 10000             # sRI samplings, default '10000'
 seed_index = 0             # sRI seed index, default '0'
+
+# ---- molecular basis and size ----
+mol = gto.M(atom = atom, basis = basis, verbose = 0)
+print(f" System size ({basis}): {mol.nelectron} electrons, {mol.nao_nr()} AO basis functions", flush = True)
+del mol
 
 # ---- common input parameters ----
 inp_kwargs = dict(
